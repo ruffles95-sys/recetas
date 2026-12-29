@@ -1,0 +1,1 @@
+{"name": "Recetas", "short_name": "Recetas", "lang": "es", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#EDE9E1", "theme_color": "#EDE9E1", "icons": [{"src": "icono-512.png", "sizes": "512x512", "type": "image/png"}, {"src": "icono-180.png", "sizes": "180x180", "type": "image/png"}]}
